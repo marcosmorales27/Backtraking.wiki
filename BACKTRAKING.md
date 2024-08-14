@@ -11,6 +11,8 @@ Exploración: explica cómo se intenta construir una solución paso a paso.
 Verificación: verifica en cada paso si la solución parcial está bien 
 Retroceso: se retrocede cuando una solución parcial no puede llevar a una solución completa, y continúa probando otras alternativas
 
+![image](https://github.com/user-attachments/assets/30698acb-b960-4add-8292-8b124662307a)
+
 Ejemplo Práctico: Sudoku
 Sudoku es un rompecabezas numérico que consiste en una cuadrícula de 9x9, subdividida en 9 partes de 3x3. El objetivo es llenar la cuadrícula de modo que cada fila contenga los números del 1 al 9 sin repetir, cada columna contenga los números del 1 al 9 sin repetir. y cada una de las 9 partes de 3x3 contenga los números del 1 al 9 sin repetir.
 
