@@ -7,9 +7,9 @@ Tenemos como ejemplos simples donde podemos aplicarlo, como resolver un rompecab
 
 ## Estructura de un Algoritmo de Backtracking
 
-Exploración: explica cómo se intenta construir una solución paso a paso.
-Verificación: verifica en cada paso si la solución parcial está bien 
-Retroceso: se retrocede cuando una solución parcial no puede llevar a una solución completa, y continúa probando otras alternativas
+* Exploración: explica cómo se intenta construir una solución paso a paso.
+* Verificación: verifica en cada paso si la solución parcial está bien 
+* Retroceso: se retrocede cuando una solución parcial no puede llevar a una solución completa, y continúa probando otras alternativas
 
 ![image](https://github.com/user-attachments/assets/30698acb-b960-4add-8292-8b124662307a)
 
